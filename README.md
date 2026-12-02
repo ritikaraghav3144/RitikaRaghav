@@ -42,5 +42,3 @@ Through this project, I improved my SQL skills, learned data preparation using E
 - Add predictive analysis.
 
 ---
-
-**GitHub:** [@vsumitwork](https://github.com/vsumitwork)
