@@ -18,7 +18,8 @@ I used SQL for data analysis, Excel to organize the results, and Tableau to crea
 
 ## Dashboard Preview
 
-![COVID-19 Dashboard](Images/dashboard-preview.png)
+![COVID-19 Dashboard]![Uploading dashboard-preview.png…]()
+
 
 ## Project Files
 - SQL queries
