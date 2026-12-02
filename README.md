@@ -16,9 +16,10 @@ I used SQL for data analysis, Excel to organize the results, and Tableau to crea
 - Identified population infection rates by country.
 - Visualized infection trends for countries like India, USA, China, and Mexico.
 
+
 ## Dashboard Preview
 
-![COVID-19 Dashboard]![Uploading dashboard-preview.png…]()
+![COVID-19 Dashboard](dashboard-preview.png)
 
 
 ## Project Files
